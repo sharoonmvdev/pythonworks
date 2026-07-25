@@ -1,0 +1,42 @@
+in python we use to represnt a block by using colon[:]
+
+eg:
+
+malayalam:
+   vazha 2
+   aadu 3
+
+tamil:
+   leo
+   karuppu
+
+telungu:
+   kgf
+
+here the spacing is called intendation
+each block can had specific spacing
+
+
+colon is used along with 
+1)decisionmaking statements
+if
+else
+elif
+match
+case
+
+2)looping statements
+for
+while
+
+3)functions
+def
+
+4)object oriented programming
+class
+
+5)error handling
+try
+except
+finally
+

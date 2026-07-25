@@ -1,0 +1,58 @@
+# query for listing all databases
+
+    mysql> show database;
+
+# query for creating a new database
+
+    mysql> create database database_name;
+
+# query for switch into a database
+
+    mysql> use database_name;
+
+# query for creating table
+
+    mysql> create table table_name(
+
+         coloumn_name data_type constraint key,
+         coloumn_name data_type constraint,
+         coloumn_name data_type constraint,
+         coloumn_name data_type constraint,
+         coloumn_name data_type constraint,
+
+    )
+
+
+    eg:
+
+    create table vehicle(
+
+        id int auto_increment PRIMARY KEY,
+        name varchar(200) not null,
+        price decimal(10,2) not null,
+        model varchar(100) not null,
+        fuel_type enum("petrol","diesel","ev","cng") default petrol,
+        running_km int default 100,
+        location varchar(100) not null,
+        contact varchar(15) not null,
+        owner_type enum("single","second","third","others") default "single"
+    );
+
+
+# query for describing table
+
+     mysql> decs table_name;
+
+# query for inserting records
+
+     mysql> insert into table_name(coulmn1,column2,,,) values(val1,val2,val3,,)
+
+     eg:
+
+     mysql> insert into vehicle(name,price,model,fuel_type,kunning_km,location,contact,owner_type) values
+                               ("splendor",20000,2000,"petrol",34000,"thrissur",12345678,"single") 
+
+# query for seeing the table completely
+
+    mysql> select * from table_name;
+

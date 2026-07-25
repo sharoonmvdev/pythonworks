@@ -1,0 +1,42 @@
+Input and Output Functions
+=========================
+
+>input()
+>print()
+
+
+Type Conversion Functions
+=========================
+
+>int()
+>float()
+>str()
+>list()
+>set()
+>dict()
+>tuple()
+
+Mathematical Functions
+======================
+
+sum()
+min()
+max()
+pow()
+abs()
+round()
+
+
+Sequence
+========
+
+len()
+enumarate()
+range()
+
+
+Logical Functions
+=================
+
+any()
+all()

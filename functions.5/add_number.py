@@ -1,0 +1,7 @@
+#function with parameter
+
+def addition(num1,num2):
+
+    print(num1+num2)
+
+addition(10,20)
